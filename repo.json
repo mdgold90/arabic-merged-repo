@@ -1,0 +1,11 @@
+{
+  "name": "العربي المدمج - مدبلج ومترجم",
+  "description": "دمج 4 مستودعات عربية: CS-AR + الوجهة العربية MehdiGM + Arabico + Abodabodd",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/mo7AmMeD64/cs-ar/main/repo/plugins.json",
+    "https://raw.githubusercontent.com/mehdigm4life/mehdigm-stream/main/plugins.json",
+    "https://github.com/aymanbest/Arabico/raw/main/plugins.json",
+    "https://raw.githubusercontent.com/Abodabodd/re-3arabi/refs/heads/builds/plugins.json"
+  ]
+}
